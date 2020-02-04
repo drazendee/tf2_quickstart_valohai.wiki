@@ -6,7 +6,7 @@ You can use Valohai through the [UI](http://app.valohai.com), using our [command
 
 :arrow_right: Start by creating an account at http://app.valohai.com.
 
-![Create a new Project on Valohai](resources/img/createProject.png)
+![Create a new Project on Valohai](https://github.com/DrazenDodik/tf2_quickstart_valohai/blob/master/resources/img/createProject.png?raw=trueg)
 
 Once you've logged in, click the "Create new project" button.
 * __Project name:__ Choose your project name, for example valohai-tf2-quickstart
