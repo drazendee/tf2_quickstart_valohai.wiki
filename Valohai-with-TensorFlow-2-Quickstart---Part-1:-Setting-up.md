@@ -1,5 +1,3 @@
-# Valohai with TensorFlow 2 Quickstart - Part 1: Setting up
-
 In this tutorial we'll bring the TensorFlow 2 quickstart to Valohai, taking advantage of Valohai versioned experiments, data inputs, outputs and exporting metadata to easily track & compare your models.
 
 You can use Valohai through the [UI](http://app.valohai.com), using our [command-line tools](https://docs.valohai.com/valohai-cli/) or by calling the [APIs](https://app.valohai.com/api/docs/) from your pipelines. This tutorial will focus on using the Valohai commandline tools.
