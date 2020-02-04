@@ -1,6 +1,6 @@
 We now have a couple of executions ran inside our project. Valohai will keep track of the input data used, the commands, the code version, the environment you ran it on and other key general metadata. In addition, you might have other metrics you want to keep track of, and use to compare your models. That's where Valohai metadata comes in.
 
-Valohai picks up metadata from your logs and allows you to use it filter executions, compare models and visualize said metadata.
+Valohai picks up metadata from your logs and allows you to use it filter executions, compare models and visualise said metadata.
 
 Everything that you output as [JSON](https://www.json.org/json-en.html) is picked up by Valohai as metadata, and then you can choose what you do with it.
 
@@ -45,13 +45,13 @@ model.fit(x_train, y_train, epochs=5, callbacks=[metadataCallback])
 
 On the Metadata tab you'll be able to see your metadata as a Time Series or a Scatter Plot graph. As in this tutorial, we're using outputting the accuracy and loss of each epoch, you can select `epoc`as the value to plot on the X-axis and select both `acc` and `loss` on the Y-axis, to see the values visualized on the Time Series graph.
 
-![Metadata in Times Series graph](../resources/img/metadata.png)
+![Metadata in Times Series graph](../tree/master/resources/img/metadata.png)
 
 > :arrow_right: Are you looking to use TensorBoard with Valohai? Check out our [tutorial on TensorBoard + Valohai](https://blog.valohai.com/tensorboard-tutorial).
 
 You can also view this metadata in your Executions-view, so you can easily filter and compare your different executions. Go to your Projects Executions-tab and above open the "Show columns" selection, on the right side above the table. You can these select to show the `acc` and `loss` metadata, so easily compare models that export this metadata.
 
-![Execution table with metadata](../resources/img/execution_metadata.png)
+![Execution table with metadata](../tree/master/resources/img/execution_metadata.png)
 
 > :bulb: You might have noticed that the table on the Executions view is showing you the latest value from the metadata. If you'd like to have it show something else, like the best accuracy or the results of your `model.evaluate` you can just do a `json.dumps` at the end of the execution and Valohai will pick it up as the latest value.
 
