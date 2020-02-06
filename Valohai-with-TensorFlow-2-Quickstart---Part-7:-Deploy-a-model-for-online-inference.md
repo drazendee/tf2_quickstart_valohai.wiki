@@ -180,6 +180,20 @@ To get your new prediction service is really easy - you'll just need to push the
 > opencv-python==4.2.0.32
 > pillow
 >```
+> We'll also need to update the Dockerfile to install some additional libraries on the container image. In your `Dockerfile` update the apt install with new packages needed to run code
+>
+>```Dockerfile
+># Install lower level dependencies
+># Run newest updates, install python etc.
+>RUN apt-get update --fix-missing && \
+>    apt-get install -y curl python3 python3-pip && \
+>    update-alternatives --install /usr/bin/python python /usr/bin/python3 10 && \
+>    update-alternatives --install /usr/bin/pip pip /usr/bin/pip3 10 && \
+>    apt install -y libsm6 libxext6 libxrender-dev && \
+>    apt-get clean && \
+>    apt-get autoremove && \
+>    rm -rf /var/lib/apt/lists/*
+>```
 > Then just run again `docker build --t myaccount/name:tag .` and `docker push myaccount/name:tag` to get a new version to your repository.
 > > :bulb: You might want to change the tag for this new version, so put it as `myaccount/name:0.0.2` for example
 >
@@ -188,8 +202,6 @@ To get your new prediction service is really easy - you'll just need to push the
 If you project is connected to a repository you can go and click `Fetch repository` in the web ui. Or if you haven't connected to a repo yet (or you just want to) use `vh exec run --adhoc train` to upload your new files.
 
 Go to http://app.valohai.com, navigate to your project and the Deployment-tab. There create a new deployment with the name of your choice (_valohai-tf2-quickstart_ for example) and leave the cluster as Default.
-
-![Create a new deployment](https://github.com/DrazenDodik/tf2_quickstart_valohai/blob/master/resources/img/newdeployment.png?raw=true)
 
 > :bulb: Read more about [Deployments in our docs](https://docs.valohai.com/core-concepts/deployments/).
 
@@ -202,8 +214,6 @@ You'll see that Valohai will start by pulling your custom Docker Image, building
 > :cry: I got a `Bad Gateway 500` error. That usually means there is some issue with your code. Make sure it's running correctly on your own machine, debug any issues and make sure you've define your custom Docker container properly in your `valohai.yaml`
 
 :fire: Now you can click on the link and you'll see the familiar "No Image" response. To test a deployment with an image you can click the "Test Deployment" button and then select your endpoint, set a POST request and add a field __image__ with the sample image file.
-
-![Test a Deployment](https://github.com/DrazenDodik/tf2_quickstart_valohai/blob/master/resources/img/testdeployment.png?raw=true)
 
 And tada, you got your response back! :tada::tada: Now pat yourself on the back. __Job. Well. Done.__ :sparkles::shark::sparkles::shark::sparkles:
 
