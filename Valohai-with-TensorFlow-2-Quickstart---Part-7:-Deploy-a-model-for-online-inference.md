@@ -142,7 +142,8 @@ Based on the TensorFlow 2 Documentation, we'll need to use [models.load](https:/
 :arrow_down::page_facing_up:To test the model locally we'll need to download a `model.h5` file from the outputs of one of your previous app.valohai.com executions. Go the web UI, navigate to a execution and from the outputs download a model.h5 and move it to the same folder as `predict.py`.
 
 Now in your `predict.py` add `import tensorflow as tf` at the top of your file.
-Load your model at the beginning of the file, before going into the definition of the read_input and mypredictor functions.
+
+After that load your model at the beginning of the file, before going into the definition of the read_input and mypredictor functions.
 
 ```python
     # Load our model
