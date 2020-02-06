@@ -90,3 +90,12 @@ In Valohai, you create steps for different operations or workload types. You cou
 You can read more about the valohai.yaml config file on [our docs](https://docs.valohai.com/valohai-yaml/).
 
 > :bulb: Remember that YAML is a bit fussy about indentation, so when you edit your file make sure you have the right ammount of spaces to structure the contents.
+
+### :rotating_light:A word on code repositories:rotating_light:
+One advantage of Valohai is reproducability. The fact that you can go back any execution you've ran, see the input data, parameters, metadata, code version and the ouputs. 
+
+In this tutorial we'll be primarily doing `--adhoc` runs which skip the need for pushing a new version of your code to the repository and then fetching it to Valohai. However, this will not keep track of the code versions.
+
+Make sure that you create a repository (GitHub, GitLab, BitBucket etc.) where you store your code. Then just like you normally would, do commits and push new changes there. Every time you then run a execution on Valohai, it will keep track of which commit version was used, so you can easily reference and access it (instead of playing around with offline file versions)
+
+So, maybe create that repo now? Or feel free to proceed with the tutorial as is. By default all the steps will do a `--adhoc` execution, so you're not required to have a repository to complete to the tutorial but it's definitely a good practice. And remember then instead of running `--adhoc` run your git commands to push a new version and then fetch it in Valohai to run a execution with the new code.
