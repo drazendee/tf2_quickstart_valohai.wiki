@@ -189,6 +189,8 @@ If you project is connected to a repository you can go and click `Fetch reposito
 
 Go to http://app.valohai.com, navigate to your project and the Deployment-tab. There create a new deployment with the name of your choice (_valohai-tf2-quickstart_ for example) and leave the cluster as Default.
 
+![Create a new deployment](https://github.com/DrazenDodik/tf2_quickstart_valohai/blob/master/resources/img/newdeployment.png?raw=true)
+
 > :bulb: Read more about [Deployments in our docs](https://docs.valohai.com/core-concepts/deployments/).
 
 Now create a new version for your deployment. Here you'll see that it pulled information from your YAML to show what kind of endpoints you have and what kind of files you need to upload for them.
@@ -200,6 +202,8 @@ You'll see that Valohai will start by pulling your custom Docker Image, building
 > :cry: I got a `Bad Gateway 500` error. That usually means there is some issue with your code. Make sure it's running correctly on your own machine, debug any issues and make sure you've define your custom Docker container properly in your `valohai.yaml`
 
 :fire: Now you can click on the link and you'll see the familiar "No Image" response. To test a deployment with an image you can click the "Test Deployment" button and then select your endpoint, set a POST request and add a field __image__ with the sample image file.
+
+![Test a Deployment](https://github.com/DrazenDodik/tf2_quickstart_valohai/blob/master/resources/img/testdeployment.png?raw=true)
 
 And tada, you got your response back! :tada::tada: Now pat yourself on the back. __Job. Well. Done.__ :sparkles::shark::sparkles::shark::sparkles:
 
