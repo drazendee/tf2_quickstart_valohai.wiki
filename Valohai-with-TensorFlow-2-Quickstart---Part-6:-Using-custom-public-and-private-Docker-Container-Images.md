@@ -27,7 +27,7 @@ You can find more information about building your own [Docker Images on our docs
 
 > :exclamation: Before we begin, make sure you [install Docker](https://docs.docker.com/install/) on your machine. 
 
-Start by creating a `requirements.txt` where we'll list all the python libraries required to run our code. Right now this will be very simple as in it you can just add `tensorflow-gpu==1.15.2`. That's our only requirement right now. In the next part of this tutorial we'll be looking at more requirements, when publish an endpoint for our digit prediction.
+Start by creating a `requirements.txt` where we'll list all the python libraries required to run our code. Right now this will be very simple as in it you can just add `tensorflow-gpu==2.0.1-gpu-py3`. That's our only requirement right now. In the next part of this tutorial we'll be looking at more requirements, when publish an endpoint for our digit prediction.
 
 After that highly complex requirements list we'll create the actual Dockerfile called...`Dockerfile`. You can save this in the same folder as the rest of the files we've created in this tutorial.
 
