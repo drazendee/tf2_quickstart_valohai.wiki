@@ -19,10 +19,10 @@ Start by opening your `valohai.yaml` and uncomment the lines under `parameters`.
     #  - name: example-input
     #    default: https://example.com/
     parameters:
-     - name: epoch_num
+     - name: epoch-num
        type: integer
        default: 5
-     - name: learning_rate
+     - name: learning-rate
        type: float
        default: 0.001
 ```
@@ -53,11 +53,11 @@ def getArgs():
 Now call our new function in the beginning of our file, for example after defining the functions.
 
 ```python
-    # Call our newly created getArgs() function and store the parsed arguments in a variable args. We can later access the values through it, for example args.learning_rate
+    # Call our newly created getArgs() function and store the parsed arguments in a variable args. We can later access the values through it, for example args.learning-rate
     args = getArgs()
 ```
 
-Now that we've parsed our values, we can start using them. Lets first update the simpler one: `epoch_num` by updating our `model.fit` to use the parameter value of epoch, rather than the fixed number 5.
+Now that we've parsed our values, we can start using them. Lets first update the simpler one: `epoch-num` by updating our `model.fit` to use the parameter value of epoch, rather than the fixed number 5.
 
 ```python
     model.fit(x_train, y_train, epochs=args.epoch_num, callbacks=[metadataCallback])
@@ -69,13 +69,13 @@ According to the [Tensorflow 2 documentation for the Adam optimizer](https://www
 
 ```python
    model.compile(optimizer=tf.keras.optimizers.Adam(learning_rate=args.learning_rate),
-                loss='sparse_categorical_crossentropy',
+                loss=loss_fn,
                 metrics=['accuracy'])
 ```
 
 > :exclamation: In older version of TensorFlow the learning rate parameter is called `lr` instead of learning_rate. As stated on the documentation _"lr is included for backward compatibility, recommended to use learning_rate instead."_
 
-:fire: That's it! Now lets run our new execution and pass in some parameters. You can run for example `vh exec run --adhoc train --learning_rate=0.1 --epoch_num=10` Now you'll notice that your execution with run with 10 epochs and a set learning_rate.
+:fire: That's it! Now lets run our new execution and pass in some parameters. You can run for example `vh exec run --adhoc train --learning-rate=0.1 --epoch-num=10` Now you'll notice that your execution with run with 10 epochs and a set learning-rate.
 
 ### Using Tasks do to a parameter sweep
 
@@ -91,7 +91,7 @@ Now you'll see the configuration page, which is essentially generated from the .
 
 Scroll down to the parameters section and select multiple values for `epoch_num` and try it with for example 3 new values (for example 3, 5, 10). Remember to write one value per line here.
 
-For `learning_rate` select for example linear values with start 0.001, end 0.2 and step 0.05, which results in 4 values.
+For `learning-rate` select for example linear values with start 0.001, end 0.2 and step 0.05, which results in 4 values.
 
 Now at the bottom of the page you'll see on the right side that this configuration will create a total of 12 executions (3 epoch_num configurations x 4 learning_rate configurations).
 
