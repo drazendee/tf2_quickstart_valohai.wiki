@@ -53,8 +53,10 @@ Inside the _valohai-tf2-quickstart_ folder, initialize a new Valohai project wit
 * :whale: Now it's asking you to select a Docker image to use. As you can see, it's already suggesting some images but you can always use another image.
      * You can also [create own Docker images](https://docs.valohai.com/guides/build-docker-image/) that contain all the libraries and tools you need for your experiments
         * Valohai can access public Docker images but it can also host private images on Docker Hub or Azure Container Registry, if you provide the right credentials in your organisation settings.
-    * Go to Docker Hub and find the newest TensorFlow image...or if you're feeling lazy just select 5 (`tensorflow/tensorflow:1.13.1-gpu-py3`)
+    * Go to Docker Hub and find the newest TensorFlow image...or if you're feeling lazy just use `tensorflow/tensorflow:2.0.1-gpu-py3`.
 * Confirm your selection with `y`
+
+> :bulb: Note that depending on your TensorFlow version, some of the commands and keys might differ. This tutorial is designed for the image 2.0.1
 
 Now you'll see a preview of the Valohai.yaml file. This file contains all the configuration needed to run your experiments on Valohai. You'll see the information we provided so far, and some commented lines...we'll come back to those later on.
 
