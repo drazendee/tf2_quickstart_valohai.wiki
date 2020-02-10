@@ -26,7 +26,7 @@ def logMetadata(epoch, logs):
     print(json.dumps({
         'epoch': epoch,
         'loss': str(logs['loss']),
-        'acc': str(logs['acc']),
+        'acc': str(logs['accuracy']),
     }))
 ```
 
