@@ -22,7 +22,7 @@ Start by going to your `valohai.yaml` and at the bottom define a new endpoint. U
 
 - step:
     name: Train MNIST model
-    image: tensorflow/tensorflow:1.15.2-gpu-py3
+    image: tensorflow/tensorflow:2.0.1-gpu-py3
     command: python train.py {parameters}
     inputs:
       - name: my-mnist-dataset
@@ -180,7 +180,7 @@ To get your new prediction service is really easy - you'll just need to push the
 > As you know we did a couple of `pip install` commands and got new dependencies in our predict.py code. These packages are not in our Docker image currently. How do we get them there? Simple. Update the `requirements.txt` that your Dockerfile is using with the new libraries we need:
 >
 > ```requirements.txt
-> tensorflow-gpu==1.15.2
+> tensorflow-gpu==2.0.1-gpu-py3
 > numpy
 > werkzeug==0.16.1
 > opencv-python==4.2.0.32
