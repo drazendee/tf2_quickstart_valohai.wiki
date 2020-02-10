@@ -13,7 +13,7 @@ Start by opening your `valohai.yaml` and uncomment the lines under `parameters`.
 
 - step:
     name: Train MNIST model
-    image: tensorflow/tensorflow:1.15.2-gpu-py3
+    image: tensorflow/tensorflow:2.0.1-gpu-py3
     command: python train.py {parameters}
     #inputs:
     #  - name: example-input
@@ -89,7 +89,7 @@ In the [web UI](http://app.valohai.com) open your latest execution and click on 
 
 Now you'll see the configuration page, which is essentially generated from the .yaml file and our organisation settings.
 
-Scroll down to the parameters section and select multiple values for `epoch_num`and try it with for example 3 new values (for example 3, 5, 10). Remember to write one value per line here.
+Scroll down to the parameters section and select multiple values for `epoch_num` and try it with for example 3 new values (for example 3, 5, 10). Remember to write one value per line here.
 
 For `learning_rate` select for example linear values with start 0.001, end 0.2 and step 0.05, which results in 4 values.
 
