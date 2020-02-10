@@ -11,7 +11,7 @@ The MNIST dataset can be downloaded for example from `https://storage.googleapis
 
 - step:
     name: Train MNIST model
-    image: tensorflow/tensorflow:1.15.2-gpu-py3
+    image: tensorflow/tensorflow:2.0.1-gpu-py3
     command: python train.py {parameters}
     inputs:
       - name: my-mnist-dataset
