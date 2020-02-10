@@ -5,7 +5,7 @@ In your YAML you can run multiple commands and install libraries that you're mis
 ```yaml
 - step:
     name: Train MNIST model
-    image: tensorflow/tensorflow:1.15.2-gpu-py3
+    image: tensorflow/tensorflow:2.0.1-gpu-py3
     command: 
       - pip install mypackage
       - python train.py {parameters}
